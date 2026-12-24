@@ -25,6 +25,8 @@ A fast, friendly desktop database client for **MySQL / MariaDB, PostgreSQL and S
 
 | | |
 |---|---|
+https://github.com/user-attachments/assets/c487464c-6709-417a-842b-86e1415a1a84
+
 | **Home**<br>![Home](screenshots/01-home.png) | **SQL editor**<br>![SQL editor](screenshots/02-sql-editor.png) |
 | **Query builder**<br>![Query builder](screenshots/04-query-builder.png) | **Schema designer**<br>![Schema designer](screenshots/08-schema-designer.png) |
 | **Timestamp cleaner**<br>![Timestamp cleaner](screenshots/05-clean-timestamps.png) | **Phone cleaner**<br>![Phone cleaner](screenshots/06-clean-phones.png) |
