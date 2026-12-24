@@ -2,7 +2,7 @@
 
 A fast, friendly desktop database client for **MySQL / MariaDB, PostgreSQL and SQLite** (SQL Server in beta), built to make everyday data work safer and quicker: browse, query, clean, compare, export.
 
-> Private beta. The source is closed; this page shows what it does. Interested in trying it or talking about the project? Contact: **saikiran.co.in@gmail.com**
+> Private beta. The source is closed; this page shows what it does. Interested in trying it or talking about the project? Contact: **bathinisaikiran1@gmail.com**
 
 ![Table grid](screenshots/03-table-grid.png)
 
