@@ -1,0 +1,8 @@
+Rusa DB Studio - All Rights Reserved
+
+Copyright (c) 2026 Bathini Sai Kiran. All rights reserved.
+
+This repository contains only documentation and screenshots of Rusa DB Studio.
+No licence is granted to copy, modify, redistribute, or reuse the screenshots,
+text, name, or the software they describe, except to view them here.
+The software itself is distributed separately under its own private beta licence.
